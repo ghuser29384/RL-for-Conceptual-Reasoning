@@ -1,0 +1,86 @@
+{
+  "$schema": "https://www.metaphilosophy.org/schemas/bluedot-t1-consent-record-template-v1.schema.json",
+  "template_id": "mp-bluedot-t1-consent-record-template-v1",
+  "template_version": 1,
+  "status": "unpopulated_precontact_template_no_consent_collected",
+  "prepared_at": "2026-08-23",
+  "precontact_contract_id": "mp-bluedot-t1-precontact-preparation-v1",
+  "participant_information": {
+    "document_id": "mp-bluedot-t1-participant-information-v1",
+    "path": "docs/bluedot-t1-participant-information-v1.md",
+    "sha256": "00179731d6a835a57a91fbb7ee0b4389e7b4772cb9d7f29b2e3131b5d44d2172"
+  },
+  "task_packet": {
+    "packet_id": "mp-bluedot-t1-synthetic-task-packet-v1",
+    "path": "ops/next-steps-2026-07-23/bluedot-t1-synthetic-task-packet-v1.json",
+    "sha256": "989a231629cdc89ec1bcba732cd2724db1214d3a12db6a3b6ffb40f689352e06"
+  },
+  "record_fields": {
+    "consent_record_id": null,
+    "evidence_person_id": null,
+    "role": null,
+    "participant_information_sha256_acknowledged": null,
+    "task_packet_sha256_acknowledged": null,
+    "qualification_record_ref": null,
+    "consent_recorded_at": null,
+    "consent_method": null,
+    "t1_participation_terms_version": null,
+    "t1_participation_honorarium_usd": null,
+    "withdrawal_requested_at": null,
+    "withdrawal_resolved_at": null,
+    "withdrawal_disposition": null
+  },
+  "required_affirmations": {
+    "synthetic_workload_and_price_evidence_not_research_understood": false,
+    "role_tasks_and_burden_caps_understood": false,
+    "stop_conditions_understood": false,
+    "full_role_pricing_scope_understood": false,
+    "post_task_price_response_nonbinding_understood": false,
+    "private_data_categories_understood": false,
+    "public_reporting_limits_understood": false,
+    "retention_and_withdrawal_understood": false,
+    "no_default_audio_video_screen_recording_understood": false,
+    "final_t1_participation_compensation_terms_understood": false,
+    "voluntary_participation_and_right_to_stop_understood": false,
+    "consent_to_exact_versioned_t1_collection": false
+  },
+  "separate_optional_permissions": {
+    "public_name_or_affiliation": false,
+    "identifiable_quotation": false,
+    "audio_recording": false,
+    "video_recording": false,
+    "screen_recording_or_identifiable_screenshot": false,
+    "future_contact": false
+  },
+  "privacy_boundary": {
+    "legal_name_field_present": false,
+    "email_or_contact_route_field_present": false,
+    "payment_detail_field_present": false,
+    "tax_identifier_field_present": false,
+    "government_id_field_present": false,
+    "identity_mapping_held_separately": true,
+    "pseudonymous_evidence_record_only": true
+  },
+  "current_state": {
+    "participant_exists": false,
+    "consent_requested": false,
+    "consent_recorded": false,
+    "withdrawal_request_exists": false
+  },
+  "authorization_boundary": {
+    "authorizes_candidate_selection": false,
+    "authorizes_external_outreach": false,
+    "authorizes_participant_access": false,
+    "authorizes_human_timing_collection": false,
+    "authorizes_price_acceptance_collection": false,
+    "authorizes_payment": false,
+    "authorizes_research_ratings": false,
+    "authorizes_research_start": false,
+    "authorizes_publication": false,
+    "authorizes_grant_amount_selection": false,
+    "authorizes_grant_submission": false,
+    "authorizes_merge": false,
+    "authorizes_deployment": false,
+    "authorizes_production_or_staging_data_mutation": false
+  }
+}

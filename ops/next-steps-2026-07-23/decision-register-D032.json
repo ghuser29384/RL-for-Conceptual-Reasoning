@@ -1,0 +1,10 @@
+[
+  {
+    "id": "D-032",
+    "decision": "Approve T1 pre-contact preparation only: prepare and verify the participant-information candidate, unpopulated consent template, role-specific qualification criteria, empty four-role candidate-selection template, private pseudonymous evidence schema, original synthetic task packet, and non-operative repository evidence, while authorizing no real candidate research, selection, contact, access, timing, price collection, payment, grant amount, grant submission, merge, deployment, or data mutation.",
+    "credence": 1.0,
+    "basis": "The project owner wrote exactly “Approve T1 pre-contact preparation only.” in the governing conversation.",
+    "approved_at": "2026-08-23T12:30:29Z",
+    "contract_path": "ops/next-steps-2026-07-23/bluedot-t1-precontact-owner-approval-2026-08-23.md"
+  }
+]

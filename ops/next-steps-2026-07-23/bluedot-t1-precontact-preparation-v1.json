@@ -1,0 +1,228 @@
+{
+  "$schema": "https://www.metaphilosophy.org/schemas/bluedot-t1-precontact-preparation-v1.schema.json",
+  "contract_id": "mp-bluedot-t1-precontact-preparation-v1",
+  "contract_version": 1,
+  "status": "owner_approved_precontact_preparation_complete_contact_blocked",
+  "approved_at": "2026-08-23T12:30:29Z",
+  "approved_by": "Ellen Sun",
+  "owner_instruction": "Approve T1 pre-contact preparation only.",
+  "decision_id": "D-032",
+  "dependencies": {
+    "timing_price_protocol_id": "mp-bluedot-timing-price-validation-v1",
+    "timing_price_protocol_path": "ops/next-steps-2026-07-23/bluedot-timing-price-validation-v1.json",
+    "timing_price_protocol_exact_head": "deb610d86c7ead0e530e81c0ed8492cf49772e3c",
+    "pilot_endpoint_contract_id": "mp-pilot-endpoint-design-amendment-v1",
+    "pilot_endpoint_implementation_head": "6a579c957b22719d52dc7c681a4107f517bb70eb",
+    "h11_precontact_packet_path": "ops/next-steps-2026-07-23/h-11-precontact-and-session-operations-packet-2026-08-06.md",
+    "h11_is_distinct_product_usability_work": true,
+    "t1_is_protocol_workload_and_price_evidence": true
+  },
+  "preparation_scope": {
+    "participant_information_prepared": true,
+    "consent_template_prepared_unpopulated": true,
+    "qualification_standard_prepared": true,
+    "four_role_candidate_template_prepared_empty": true,
+    "private_evidence_schema_prepared": true,
+    "original_synthetic_task_packet_prepared": true,
+    "focused_verifier_and_tests_required": true,
+    "real_candidate_research_or_selection_performed": false,
+    "external_contact_performed": false,
+    "human_evidence_collected": false,
+    "grant_amount_selected": false
+  },
+  "artifacts": {
+    "owner_approval": {
+      "path": "ops/next-steps-2026-07-23/bluedot-t1-precontact-owner-approval-2026-08-23.md",
+      "sha256": "84b88067d109948d8dccd032a3dc6d8c1c07337ecc5f4bd42d7feac52119f132"
+    },
+    "decision_register": {
+      "path": "ops/next-steps-2026-07-23/decision-register-D032.json",
+      "sha256": "d7f391be0fc3d2fc086d9a09347f8cf3641e5ad35c3eb37982e169863755591b"
+    },
+    "human_readable_packet": {
+      "path": "docs/bluedot-t1-precontact-preparation-v1.md",
+      "sha256": "c8f41f6f6c68b91c3000c319581a1007fc8e7708e9d3bb7ddb2647cec643f2df"
+    },
+    "participant_information": {
+      "id": "mp-bluedot-t1-participant-information-v1",
+      "path": "docs/bluedot-t1-participant-information-v1.md",
+      "sha256": "00179731d6a835a57a91fbb7ee0b4389e7b4772cb9d7f29b2e3131b5d44d2172"
+    },
+    "qualification_and_selection": {
+      "id": "mp-bluedot-t1-qualification-selection-v1",
+      "path": "docs/bluedot-t1-qualification-and-selection-v1.md",
+      "sha256": "5f18903e9f1e8778e00ed961d16414c0be011ff2783a4c18049775055683de8b"
+    },
+    "consent_template": {
+      "id": "mp-bluedot-t1-consent-record-template-v1",
+      "path": "ops/next-steps-2026-07-23/bluedot-t1-consent-record-template-v1.json",
+      "sha256": "70836d938f048dabeab4a96a4560755fc51fa16c1851a384189bd4ef5932a63e"
+    },
+    "candidate_selection_template": {
+      "id": "mp-bluedot-t1-candidate-selection-template-v1",
+      "path": "ops/next-steps-2026-07-23/bluedot-t1-candidate-selection-template-v1.json",
+      "sha256": "390ed01ba05db653c9aa31e1db8a17c7db709ed76538ec9e763ad9f1e505a86d"
+    },
+    "private_evidence_schema": {
+      "id": "mp-bluedot-t1-private-evidence-schema-v1",
+      "path": "ops/next-steps-2026-07-23/bluedot-t1-private-evidence-schema-v1.json",
+      "sha256": "7d0a5491438ba58368c03e4b7ac0b41e3d096b0f114c09aaf741e22e82f90d96"
+    },
+    "synthetic_task_packet": {
+      "id": "mp-bluedot-t1-synthetic-task-packet-v1",
+      "path": "ops/next-steps-2026-07-23/bluedot-t1-synthetic-task-packet-v1.json",
+      "sha256": "989a231629cdc89ec1bcba732cd2724db1214d3a12db6a3b6ffb40f689352e06"
+    }
+  },
+  "measurement_geometry": {
+    "positions": 2,
+    "critiques_per_position": 4,
+    "paired_critique_units": 8,
+    "rater_people": 2,
+    "cause_coder_people": 2,
+    "distinct_people": 4,
+    "per_rater_initial_ratings": 8,
+    "per_rater_blind_self_checks": 2,
+    "per_cause_coder_initial_cause_codes": 8,
+    "per_cause_coder_reconciliation_rehearsals": 2,
+    "total_timing_records": 72,
+    "same_person_may_fill_rater_and_cause_coder_roles": false
+  },
+  "burden_safety_caps": {
+    "are_estimates": false,
+    "rater": {
+      "maximum_active_minutes": 180,
+      "maximum_wall_clock_minutes": 240,
+      "maximum_active_minutes_per_session": 100,
+      "maximum_sessions": 2
+    },
+    "cause_coder": {
+      "maximum_active_minutes": 120,
+      "maximum_wall_clock_minutes": 180,
+      "maximum_active_minutes_per_session": 75,
+      "maximum_sessions": 2
+    },
+    "cap_reached_action": "stop_record_incomplete_route_to_needs_scope_revision",
+    "no_imputation": true,
+    "no_pressure_to_finish": true
+  },
+  "full_roles_to_price": {
+    "rater": {
+      "scope_id": "mp-pilot-core-rater-full-role-v1",
+      "public_calibration_ratings": 8,
+      "position_conclusion_records": 4,
+      "critique_interpretation_records": 16,
+      "blind_initial_ratings": 16,
+      "blind_self_checks": 4,
+      "included_substantive_reratings_cap": 2,
+      "administration_included": true
+    },
+    "cause_coder": {
+      "scope_id": "mp-pilot-cause-coder-full-role-v1",
+      "calibration_cause_code_cases": 8,
+      "independent_initial_cause_codes": 48,
+      "included_reconciliation_cases_cap": 12,
+      "final_label_snapshot_signoffs": 1,
+      "administration_included": true,
+      "overflow_requires_repricing_or_scope_revision": true
+    },
+    "post_task_question_prices_full_role_not_sample": true,
+    "post_task_question_nonbinding": true,
+    "decline_or_scope_revision_allowed": true,
+    "automatic_amount_selection": false
+  },
+  "financial_state": {
+    "currency": "USD",
+    "t1_participation_honorarium_usd": null,
+    "t1_participation_payer": null,
+    "t1_participation_payment_terms_finalized": false,
+    "full_pilot_rater_allocation_usd": null,
+    "full_pilot_cause_coder_allocation_usd": null,
+    "bluedot_request_amount_usd": null,
+    "contact_blocked_while_participation_terms_unset": true,
+    "sample_acceptance_may_depend_on_price_quote": false,
+    "price_response_creates_payment_promise": false,
+    "price_response_creates_grant_request": false
+  },
+  "candidate_state": {
+    "required_slots": [
+      "T1_RATER_A",
+      "T1_RATER_B",
+      "T1_CODER_A",
+      "T1_CODER_B"
+    ],
+    "filled_slots": 0,
+    "candidate_references": 0,
+    "selected_people": 0,
+    "contact_routes": 0,
+    "real_candidate_research_performed": false,
+    "selection_authorized": false,
+    "contact_authorized": false
+  },
+  "privacy_and_retention_candidate": {
+    "evidence_uses_pseudonymous_ids_only": true,
+    "identity_mapping_and_direct_contacts_stored_separately": true,
+    "default_audio_video_screen_recording": false,
+    "public_individual_timing": false,
+    "public_individual_or_two_person_price_amounts": false,
+    "direct_identifier_retention_trigger": "90_days_after_later_of_owner_pricing_or_redesign_decision_and_resolution_of_payment_withdrawal_or_integrity_issue",
+    "pseudonymous_person_level_retention_max_months": 18,
+    "final_terms_require_reapproval_before_contact": true,
+    "no_collection_authorized_by_retention_candidate": true
+  },
+  "readiness": {
+    "state": "precontact_preparation_complete_contact_blocked",
+    "precontact_preparation_complete": true,
+    "participant_information_distributable": false,
+    "consent_template_operational": false,
+    "private_storage_confirmed": false,
+    "t1_participation_terms_finalized": false,
+    "four_qualified_people_selected": false,
+    "schedule_and_support_window_set": false,
+    "owner_roster_and_contact_authorization_recorded": false,
+    "contact_ready": false,
+    "evidence_collection_ready": false,
+    "next_gate": "later_explicit_owner_authorization_after_compensation_storage_roster_qualification_conflict_consent_delivery_and_contact_evidence"
+  },
+  "claim_boundaries": [
+    "Prepared artifacts are not human evidence.",
+    "An empty candidate template is not participant selection.",
+    "An unpopulated consent template is not consent.",
+    "A synthetic task packet is not a research dataset or research rating.",
+    "Safety caps are not duration estimates.",
+    "T1 participation compensation remains unset.",
+    "The post-task question prices the defined full pilot role, not the T1 sample.",
+    "No price response automatically selects a BlueDot request.",
+    "T1 remains workload and nonbinding price evidence, not product usability validation or scientific validation.",
+    "H-11 product usability evidence, T1 workload evidence, pilot research ratings, and model evaluation remain separate evidence classes."
+  ],
+  "authorization_boundary": {
+    "authorizes_real_candidate_research": false,
+    "authorizes_candidate_selection": false,
+    "authorizes_contact_route_collection": false,
+    "authorizes_external_outreach": false,
+    "authorizes_participant_access": false,
+    "authorizes_human_timing_collection": false,
+    "authorizes_price_acceptance_collection": false,
+    "authorizes_research_ratings": false,
+    "authorizes_research_start": false,
+    "authorizes_payment_offer_or_promise": false,
+    "authorizes_payment": false,
+    "authorizes_grant_amount_selection": false,
+    "authorizes_grant_submission": false,
+    "authorizes_publication_of_private_evidence": false,
+    "authorizes_merge": false,
+    "authorizes_deployment": false,
+    "authorizes_production_or_staging_data_mutation": false
+  },
+  "implementation": {
+    "verifier": "scripts/verify-bluedot-t1-precontact-preparation.mjs",
+    "tests": "test/bluedot-t1-precontact-preparation.test.mjs",
+    "focused_command": "node scripts/verify-bluedot-t1-precontact-preparation.mjs",
+    "focused_test_command": "node --test test/bluedot-t1-precontact-preparation.test.mjs",
+    "full_test_command": "npm test",
+    "static_build_command": "npm run build",
+    "no_runtime_route_added": true,
+    "no_preview_or_production_deployment_required": true
+  }
+}

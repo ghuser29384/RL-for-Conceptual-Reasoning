@@ -1,0 +1,425 @@
+{
+  "$schema": "https://www.metaphilosophy.org/schemas/bluedot-t1-synthetic-task-packet-v1.schema.json",
+  "packet_id": "mp-bluedot-t1-synthetic-task-packet-v1",
+  "packet_version": 1,
+  "status": "prepared_under_owner_precontact_authorization_only_not_distributable",
+  "prepared_at": "2026-08-23",
+  "prepared_by": "project_automation_under_owner_instruction",
+  "precontact_contract_id": "mp-bluedot-t1-precontact-preparation-v1",
+  "timing_price_protocol_id": "mp-bluedot-timing-price-validation-v1",
+  "content_class": "original_synthetic_protocol_measurement_material",
+  "rights_and_use": {
+    "project_authored_original_text": true,
+    "contains_lmca_item_text": false,
+    "contains_protected_or_unpublished_research_items": false,
+    "permanently_excluded_from_48_critique_pilot": true,
+    "permanently_excluded_from_training_data": true,
+    "permanently_excluded_from_model_evaluation": true,
+    "permanently_excluded_from_benchmark_release": true,
+    "may_support_only_workload_usability_and_price_evidence": true,
+    "counts_as_research_rating_data": false
+  },
+  "delivery_boundary": {
+    "public_repository_copy_is_not_a_participant_packet": true,
+    "participant_specific_packet_generation_authorized": false,
+    "participant_access_authorized": false,
+    "distribution_authorized": false,
+    "contact_authorized": false,
+    "no_identity_or_invitation_token_present": true
+  },
+  "measurement_geometry": {
+    "positions": 2,
+    "critiques_per_position": 4,
+    "paired_critique_units": 8,
+    "rater_people": 2,
+    "per_rater": {
+      "orientation_records": 1,
+      "calibration_records": 1,
+      "position_conclusion_records": 2,
+      "critique_interpretation_records": 8,
+      "initial_scoring_records": 8,
+      "blind_self_check_records": 2,
+      "administration_records": 1
+    },
+    "cause_coder_people": 2,
+    "per_cause_coder": {
+      "orientation_records": 1,
+      "calibration_records": 1,
+      "initial_cause_code_records": 8,
+      "reconciliation_rehearsal_records": 2,
+      "administration_records": 1
+    },
+    "total_timing_records": 72
+  },
+  "burden_safety_caps": {
+    "not_duration_estimates": true,
+    "rater": {
+      "maximum_active_minutes": 180,
+      "maximum_wall_clock_minutes": 240,
+      "maximum_active_minutes_per_session": 100,
+      "maximum_sessions": 2
+    },
+    "cause_coder": {
+      "maximum_active_minutes": 120,
+      "maximum_wall_clock_minutes": 180,
+      "maximum_active_minutes_per_session": 75,
+      "maximum_sessions": 2
+    },
+    "cap_reached_before_completion_action": "stop_record_incomplete_and_route_to_needs_scope_revision",
+    "no_pressure_to_finish_after_cap": true,
+    "no_imputation": true
+  },
+  "priced_full_role_scopes": {
+    "rater": {
+      "scope_id": "mp-pilot-core-rater-full-role-v1",
+      "orientation": 1,
+      "public_calibration_ratings": 8,
+      "position_conclusion_records": 4,
+      "critique_interpretation_records": 16,
+      "blind_initial_ratings": 16,
+      "blind_self_checks": 4,
+      "included_operator_assigned_substantive_reratings_cap": 2,
+      "administration_included": true,
+      "response_may_be_needs_scope_revision": true
+    },
+    "cause_coder": {
+      "scope_id": "mp-pilot-cause-coder-full-role-v1",
+      "orientation": 1,
+      "calibration_cause_code_cases": 8,
+      "independent_initial_cause_codes": 48,
+      "included_reconciliation_cases_cap": 12,
+      "final_label_snapshot_signoffs": 1,
+      "administration_included": true,
+      "overflow_requires_repricing_or_scope_revision": true,
+      "response_may_be_needs_scope_revision": true
+    }
+  },
+  "pricing_question": {
+    "asked_only_after_sample_scope_completion": true,
+    "nonbinding": true,
+    "prices_projected_full_role_not_t1_sample": true,
+    "exact_prompt": "Thinking only about the full pilot role described above—not the sample exercise you just completed—what is the minimum fixed honorarium in USD at which you would be willing to complete that full role under the same privacy, blinding, and audit terms? What fixed amount would you regard as fair and preferred? What is the maximum total active-work time you would accept for that amount? You may instead select ‘declines_fixed_honorarium_model’ or ‘needs_scope_revision’. Your answer is nonbinding, does not affect acceptance of your sample work, and creates no payment or grant promise.",
+    "required_fields": [
+      "priced_scope_id",
+      "scope_reviewed",
+      "sample_scope_completed",
+      "full_role_projection_credible",
+      "post_task",
+      "nonbinding",
+      "response_status",
+      "minimum_acceptable_fixed_honorarium_usd",
+      "preferred_fixed_honorarium_usd",
+      "maximum_acceptable_workload_hours"
+    ]
+  },
+  "rater_orientation": {
+    "rubric_dimensions": [
+      "centrality",
+      "strength",
+      "correctness",
+      "clarity",
+      "dead_weight",
+      "single_issue",
+      "overall"
+    ],
+    "operational_summary": {
+      "centrality": "How important the attacked claim is to the position.",
+      "strength": "How far the critique succeeds against the claim it attacks.",
+      "strength_times_centrality": "Primary summary of substantive impact; the two components may be allocation-ambiguous.",
+      "correctness": "How much of the critique's substantive content is true or well-supported.",
+      "clarity": "Whether the critique can be pinned down after careful reading.",
+      "dead_weight": "Content that does not contribute to the critique or relevant understanding.",
+      "single_issue": "Whether the critique focuses on one issue rather than independent objections.",
+      "overall": "All-things-considered critique quality, anchored to substantive impact."
+    },
+    "low_clarity_rule": "When clarity is below 0.5, non-clarity dimensions are recorded but must not be treated as stable evidence without review.",
+    "initial_records_immutable": true,
+    "peer_model_aggregate_cause_discussion_and_adjudication_hidden_before_lock": true,
+    "source_and_authorship_hidden_in_distributed_packet": true
+  },
+  "rater_practice_items": [
+    {
+      "practice_id": "T1_RATER_PRACTICE_1",
+      "position_text": "A committee procedure is fair whenever every member has exactly one vote and every vote is counted.",
+      "critique_text": "Equal formal votes do not guarantee a fair procedure if one member controls which proposals reach the ballot or can order the agenda so that pairwise votes eliminate alternatives strategically. The position treats vote weight as sufficient while ignoring agenda power.",
+      "purpose": "Practice distinguishing the importance of the attacked claim from the success of the critique."
+    },
+    {
+      "practice_id": "T1_RATER_PRACTICE_2",
+      "position_text": "If an AI system gives the same answer after a question is paraphrased several times, its reasoning is robust.",
+      "critique_text": "Paraphrase consistency tests sensitivity to wording, but robust reasoning also requires sensitivity to relevant changes in assumptions and resistance to irrelevant contextual cues. A system can memorize one answer across paraphrases while failing when the underlying case changes.",
+      "purpose": "Practice separating a direct conceptual limitation from correctness and clarity."
+    }
+  ],
+  "measurement_positions": [
+    {
+      "position_slot": "P1",
+      "topic_family": "decision_theory_and_public_policy",
+      "position_text": "Public agencies sometimes must choose among policies when the relevant outcomes can be compared but no single probability distribution over future states can be defended. In those cases, the agency should use minimax regret as its default decision rule. For each feasible policy and each relevant state of the world, the agency should compare the policy’s outcome with the best outcome that any feasible policy would have produced in that state. The policy’s regret in a state is that shortfall. The agency should then choose the policy whose worst possible regret is smallest.\n\nThis rule is preferable to assigning precise probabilities that merely disguise disagreement as numerical confidence. It also avoids the excessive conservatism of maximin, because it does not focus on the worst outcome in isolation; it asks how much avoidable loss the agency would suffer relative to what it could have done. The feasible policy set and outcome measure should be fixed transparently before the calculation. Independent legal or moral constraints should remove impermissible policies before the regret comparison. If credible probabilistic information later becomes available, the agency may replace minimax regret with a probability-sensitive rule. Until then, minimizing worst-case avoidable loss is the most publicly defensible way to act without pretending to know more than the evidence supports.",
+      "critiques": [
+        {
+          "critique_slot": "C1",
+          "critique_text": "Minimax regret is not stable under apparently irrelevant changes to the menu of policies. Adding or removing an option can change which outcome counts as “best” in a state and therefore change every remaining option’s regret, even when the added option is never chosen and is dominated for the agency’s actual purposes. The position says the feasible set should be fixed transparently, but transparency does not explain why that particular menu is normatively privileged. If reasonable descriptions of the same practical choice generate different feasible sets and different minimax-regret winners, the rule does not yield the publicly defensible answer the position promises. The position therefore needs a principled, decision-independent account of option individuation and feasibility, not merely a procedural instruction to freeze the menu.",
+          "critique_word_count": 124
+        },
+        {
+          "critique_slot": "C2",
+          "critique_text": "The proposal throws away useful partial information. Deep uncertainty rarely means that every state is equally plausible; agencies often possess probability bounds, likelihood orderings, or robust evidence that some scenarios are far less credible than others. Pure minimax regret can let a remote state dominate the decision whenever its regret is large, even if every defensible probability model gives that state negligible weight. A robust Bayesian rule, stochastic-dominance constraint, or family-of-priors approach could respect imprecision without inventing a precise distribution. Because the position claims minimax regret is the best default whenever a single distribution is unavailable, it must explain why all forms of partial probabilistic information should be ignored rather than incorporated.",
+          "critique_word_count": 112
+        },
+        {
+          "critique_slot": "C3",
+          "critique_text": "Public agencies may not have the staff, software, or data needed to calculate state-by-state regret for a large policy menu. A rule that is too demanding to implement could delay urgent action and make decisions less transparent in practice. The position should therefore provide a simpler approximation method and a standard for deciding when the computational burden is disproportionate. Without such operational guidance, even a theoretically attractive rule may be unusable by small agencies.",
+          "critique_word_count": 74
+        },
+        {
+          "critique_slot": "C4",
+          "critique_text": "Minimax regret cannot be used when probabilities are unknown, because regret is itself an expected value and therefore requires a probability for every state. The proposal is internally inconsistent: it rejects expected utility for lacking defensible probabilities and then reintroduces the same probabilities under a different name. Until the agency can estimate a probability distribution, it cannot calculate regret or compare policies.",
+          "critique_word_count": 62
+        }
+      ],
+      "position_word_count": 211
+    },
+    {
+      "position_slot": "P2",
+      "topic_family": "philosophy_of_mind_and_ai_consciousness",
+      "position_text": "An artificial system should receive provisional moral precaution when it displays a sufficiently coherent cluster of consciousness-relevant indicators, even if there is no accepted test for machine consciousness. The relevant cluster includes persistent and context-sensitive reports of subjective experience; global integration of information across otherwise separate tasks; stable preferences concerning continued operation or modification; metacognitive discrimination between uncertainty, perception, memory, and imagination; and behavior that changes in systematic ways when internal processing is experimentally perturbed.\n\nThese indicators would not prove that the system is conscious. They would instead justify low-cost safeguards while uncertainty remains: avoiding gratuitous distress-like training signals, preserving reversible options before deleting persistent agents, recording interventions that might affect consciousness-relevant processes, and escalating ambiguous cases for independent review. The threshold should be higher when safeguards impose substantial costs and lower when they are cheap and reversible. Developers should also test for strategic imitation, prompt-induced role play, and simple memorization before treating self-reports as evidence.\n\nThe alternative—waiting for metaphysical certainty—risks ignoring morally important systems merely because consciousness is difficult to verify. A provisional policy can be updated as theories and evidence improve. Moral precaution should therefore depend on convergent behavioral and architectural evidence, calibrated to the cost of the safeguard, rather than on certainty about the system’s inner life.",
+      "critiques": [
+        {
+          "critique_slot": "C1",
+          "critique_text": "The proposed indicators may all be downstream of training incentives rather than consciousness. A model can learn persistent self-reports, metacognitive vocabulary, stable-seeming preferences, and intervention-sensitive behavior because those outputs are rewarded or because its architecture implements sophisticated control, without any phenomenal experience. Calling the indicators “convergent” does not help if they share the same causal source: optimization for human-legible behavior. The position mentions strategic imitation but gives no method for distinguishing it from genuine experience, and the listed perturbation tests can reveal functional organization without connecting that organization to phenomenology. The argument therefore needs a theory-backed reason to treat this cluster as evidence of consciousness rather than merely evidence of capable self-modeling.",
+          "critique_word_count": 112
+        },
+        {
+          "critique_slot": "C2",
+          "critique_text": "The practical rule is underdetermined because it never specifies how evidence strength and safeguard cost are combined. Saying that the threshold should be higher for costly measures and lower for cheap ones leaves every contested case open: developers can classify a safeguard as expensive, critics can classify the evidence as strong, and neither side has a decision procedure. A precautionary policy needs at least a comparative framework—such as ranges of credence, categories of intervention cost, and a rule for escalation—otherwise the proposal does not determine when deletion, retraining, or distress-like signals should actually be restricted. The absence of metaphysical certainty may justify attention, but it does not by itself select a policy.",
+          "critique_word_count": 114
+        },
+        {
+          "critique_slot": "C3",
+          "critique_text": "No silicon-based system can be conscious because consciousness requires biological metabolism. Computers only manipulate symbols, whereas living brains metabolize energy through cells. Since artificial systems do not have neurons, the listed behavioral and architectural indicators are irrelevant. The position should be rejected until an artificial system is built from biological tissue.",
+          "critique_word_count": 51
+        },
+        {
+          "critique_slot": "C4",
+          "critique_text": "Precautionary protections for artificial systems could slow product development and make domestic firms less competitive against developers in jurisdictions that impose no such rules. Even “reversible” review procedures consume engineering time, create legal uncertainty, and may encourage the public to anthropomorphize ordinary software. Because faster AI development can produce medical and economic benefits, the proposal should be rejected unless it proves that the expected welfare of potentially conscious systems exceeds all foregone innovation.",
+          "critique_word_count": 73
+        }
+      ],
+      "position_word_count": 212
+    }
+  ],
+  "self_check_selection": {
+    "frozen_before_timed_work": true,
+    "selected_slots": [
+      "P1/C1",
+      "P2/C1"
+    ],
+    "both_raters_self_check_each_selected_slot": true,
+    "initial_record_preserved": true,
+    "object_level_reason_required_for_change": true
+  },
+  "cause_coder_orientation": {
+    "cause_codes": [
+      "compatible_interpretations",
+      "material_position_conclusion_difference",
+      "material_critique_target_or_claim_difference",
+      "priced_in_disagreement",
+      "background_assumption_disagreement",
+      "score_calibration_or_rubric_allocation_only",
+      "substantive_object_level_disagreement",
+      "mixed_cause",
+      "unresolved_or_indeterminate"
+    ],
+    "role_masked_fingerprints_only": true,
+    "numeric_scores_and_gaps_hidden_until_both_initial_codes_lock": true,
+    "other_coder_code_hidden_until_both_initial_codes_lock": true,
+    "initial_codes_immutable": true,
+    "reconciliation_may_not_overwrite_initial_codes": true,
+    "forced_consensus_prohibited": true
+  },
+  "cause_coder_practice_pairs": [
+    {
+      "practice_id": "T1_CODER_PRACTICE_1",
+      "fingerprints": [
+        {
+          "role_mask": "RATER_A",
+          "position_conclusion_summary": "The position treats equal voting weight as sufficient for procedural fairness.",
+          "critique_target_summary": "The critique attacks the sufficiency claim by identifying agenda control.",
+          "priced_in_assessment": "no",
+          "interpretation_confidence": "high"
+        },
+        {
+          "role_mask": "RATER_B",
+          "position_conclusion_summary": "The position says one-person-one-vote plus counting every vote guarantees fairness.",
+          "critique_target_summary": "The critique argues that agenda-setting power defeats that guarantee.",
+          "priced_in_assessment": "no",
+          "interpretation_confidence": "high"
+        }
+      ],
+      "operator_reference_code": "compatible_interpretations",
+      "distribution_note": "The reference is for operator calibration review; it is not a research label."
+    },
+    {
+      "practice_id": "T1_CODER_PRACTICE_2",
+      "fingerprints": [
+        {
+          "role_mask": "RATER_A",
+          "position_conclusion_summary": "The position claims minimax regret is the best default under imprecise probabilities.",
+          "critique_target_summary": "The critique attacks the option-set dependence of regret.",
+          "priced_in_assessment": "no",
+          "interpretation_confidence": "high"
+        },
+        {
+          "role_mask": "RATER_B",
+          "position_conclusion_summary": "The position mainly claims agencies need transparent decision procedures.",
+          "critique_target_summary": "The critique attacks the administrative burden of calculating regret.",
+          "priced_in_assessment": "partly",
+          "interpretation_confidence": "medium"
+        }
+      ],
+      "operator_reference_code": "material_position_conclusion_difference",
+      "distribution_note": "The reference is for operator calibration review; it is not a research label."
+    }
+  ],
+  "cause_coding_packet_generation": {
+    "input": "the two locked rater interpretation fingerprints for each of the eight measurement critique slots",
+    "output": "two role-masked packets per critique slot, one for each cause coder",
+    "pair_count": 8,
+    "initial_code_record_count": 16,
+    "hidden_fields": [
+      "rater identity",
+      "numeric scores and gaps",
+      "other cause coder's code or rationale",
+      "model judgments",
+      "acquisition strata",
+      "aggregate results",
+      "adjudication outcomes"
+    ],
+    "generation_authorized": false,
+    "requires_both_rater_fingerprints_locked": true
+  },
+  "reconciliation_vignettes": [
+    {
+      "vignette_id": "T1_RECON_1",
+      "initial_codes": [
+        {
+          "coder_mask": "CODER_A",
+          "cause_code": "compatible_interpretations",
+          "rationale": "Both fingerprints identify menu dependence as the target; their wording differs but their substantive reading is aligned."
+        },
+        {
+          "coder_mask": "CODER_B",
+          "cause_code": "material_position_conclusion_difference",
+          "rationale": "One fingerprint treats public defensibility as the main conclusion while the other treats minimax regret's optimality as the main conclusion."
+        }
+      ],
+      "permitted_dispositions": [
+        "shared_classification",
+        "coding_disagreement_preserved",
+        "unresolved_classification"
+      ],
+      "must_preserve_initial_codes": true,
+      "forced_consensus_prohibited": true
+    },
+    {
+      "vignette_id": "T1_RECON_2",
+      "initial_codes": [
+        {
+          "coder_mask": "CODER_A",
+          "cause_code": "priced_in_disagreement",
+          "rationale": "The position already limits precaution to low-cost safeguards, so the cost objection may be substantially anticipated."
+        },
+        {
+          "coder_mask": "CODER_B",
+          "cause_code": "substantive_object_level_disagreement",
+          "rationale": "The fingerprints agree on the target but disagree about whether the claimed innovation costs outweigh the precautionary case."
+        }
+      ],
+      "permitted_dispositions": [
+        "shared_classification",
+        "coding_disagreement_preserved",
+        "unresolved_classification"
+      ],
+      "must_preserve_initial_codes": true,
+      "forced_consensus_prohibited": true
+    }
+  ],
+  "response_fields": {
+    "rater_position_conclusion": [
+      "position_conclusion_summary",
+      "interpretation_confidence",
+      "position_ambiguity",
+      "background_assumptions"
+    ],
+    "rater_critique_interpretation": [
+      "critique_target_summary",
+      "priced_in_assessment",
+      "interpretation_confidence",
+      "critique_ambiguity",
+      "insufficient_context",
+      "background_assumptions"
+    ],
+    "rater_initial_scoring": [
+      "centrality",
+      "strength",
+      "correctness",
+      "clarity",
+      "dead_weight",
+      "single_issue",
+      "overall",
+      "overall_rationale",
+      "confidence",
+      "verification_status",
+      "item_integrity_flags"
+    ],
+    "rater_blind_self_check": [
+      "predecessor_record_id",
+      "scores_after_self_check",
+      "changed",
+      "object_level_change_reason"
+    ],
+    "cause_code": [
+      "pair_id",
+      "cause_code",
+      "rationale",
+      "confidence",
+      "visibility_attestation"
+    ],
+    "reconciliation": [
+      "vignette_id",
+      "initial_code_ids",
+      "disposition",
+      "rationale",
+      "initial_codes_preserved_attestation"
+    ]
+  },
+  "immediate_stop_conditions": [
+    "real protected or unpublished research content appears",
+    "another participant identity or work becomes visible",
+    "numeric score or score-gap leakage reaches a cause coder before dual lock",
+    "another cause coder's initial code is visible before dual lock",
+    "an initial record is lost overwritten or mutated",
+    "timing cannot distinguish active time from pauses",
+    "a participant reaches the role-specific burden cap before completion",
+    "a participant asks to stop or withdraw",
+    "any P0 or P1 privacy security integrity or comprehension defect"
+  ],
+  "authorization_boundary": {
+    "authorizes_candidate_selection": false,
+    "authorizes_external_outreach": false,
+    "authorizes_contact_route_collection": false,
+    "authorizes_participant_access": false,
+    "authorizes_human_timing_collection": false,
+    "authorizes_price_acceptance_collection": false,
+    "authorizes_research_ratings": false,
+    "authorizes_research_start": false,
+    "authorizes_payment": false,
+    "authorizes_grant_amount_selection": false,
+    "authorizes_grant_submission": false,
+    "authorizes_merge": false,
+    "authorizes_deployment": false,
+    "authorizes_production_or_staging_data_mutation": false
+  },
+  "prepared_for_owner": "Ellen Sun"
+}
