@@ -13,6 +13,9 @@ const DOC_PATHS = [
   "docs/bluedot-t1-screening-contact-draft-v1.md",
 ];
 
+const PRIVATE_DISCOVERY_SHA256 = "0bba40a0470c2227fa2c9a2eece89db657470ba1524bb2ff8c835f92e50ef30d";
+const PRIVATE_DISCOVERY_BYTES = 11688;
+
 const FORBIDDEN_PUBLIC_PATTERNS = [
   /@osu\.edu/i,
   /@iu\.edu/i,
@@ -66,7 +69,7 @@ export function validateGovernanceDiscoveryState({ contract, manifest, documents
   const errors = [];
 
   push(errors, contract?.contract_id === "mp-bluedot-t1-governance-discovery-v1", "wrong contract id");
-  push(errors, contract?.contract_version === 1, "wrong contract version");
+  push(errors, contract?.contract_version === 2, "wrong contract version");
   push(errors, contract?.approved_by === "Ellen Sun", "wrong owner");
   push(errors, contract?.approved_at === "2026-08-24", "wrong approval date");
   push(errors, contract?.dependencies?.parent_precontact_repository_head === "3ef858eeacebb97607a54265b4991b467aaeb6f9", "wrong parent head");
@@ -129,12 +132,14 @@ export function validateGovernanceDiscoveryState({ contract, manifest, documents
   push(errors, storage.storage_effective === false, "storage must remain ineffective before creation");
 
   const discovery = contract?.candidate_discovery ?? {};
-  push(errors, discovery.private_artifact_sha256 === "42d5d73127b59762def5b0519a864aef5afd1a709e4f76beadbe2c895d8d0c12", "private shortlist hash drift");
-  push(errors, discovery.private_artifact_bytes === 9069, "private shortlist size drift");
+  push(errors, discovery.private_artifact_version === 2, "private shortlist version drift");
+  push(errors, discovery.private_artifact_sha256 === PRIVATE_DISCOVERY_SHA256, "private shortlist hash drift");
+  push(errors, discovery.private_artifact_bytes === PRIVATE_DISCOVERY_BYTES, "private shortlist size drift");
   push(errors, discovery.stored_outside_repository === true, "private shortlist must stay outside repository");
   push(errors, discovery.candidate_names_or_emails_in_repository === false, "candidate names/emails cannot enter repository");
   push(errors, discovery.total_discovered === 8, "candidate discovery count drift");
   push(errors, discovery.rater_pool === 4 && discovery.cause_coder_pool === 4, "candidate pool role counts drift");
+  push(errors, discovery.referral_sources === 2, "referral source count drift");
   push(errors, discovery.selected === 0 && discovery.contacted === 0, "no candidate may be selected or contacted");
   push(errors, discovery.conflict_cleared === 0 && discovery.packet_exposure_cleared === 0 && discovery.calibration_accepted === 0, "screening or calibration cannot be pre-claimed");
   push(errors, discovery.willingness_inferred === false && discovery.qualification_finalized === false, "willingness or final qualification cannot be inferred");
@@ -153,11 +158,14 @@ export function validateGovernanceDiscoveryState({ contract, manifest, documents
   push(errors, contract?.next_gate?.partial_completion_authorizes_access === false, "partial completion cannot authorize access");
 
   push(errors, manifest?.manifest_id === "mp-bluedot-t1-candidate-discovery-manifest-v1", "wrong discovery manifest id");
+  push(errors, manifest?.manifest_version === 2, "wrong discovery manifest version");
+  push(errors, manifest?.private_artifact_version === 2, "wrong private artifact version");
   push(errors, manifest?.private_artifact_sha256 === discovery.private_artifact_sha256, "manifest/contract shortlist hash mismatch");
   push(errors, manifest?.private_artifact_bytes === discovery.private_artifact_bytes, "manifest/contract shortlist size mismatch");
   push(errors, manifest?.stored_outside_repository === true, "manifest must state outside-repository storage");
   push(errors, manifest?.contains_candidate_names_or_emails === false, "manifest cannot contain candidate names/emails");
   push(errors, manifest?.counts?.total_discovered === 8, "manifest discovery count drift");
+  push(errors, manifest?.counts?.referral_sources === 2, "manifest referral-source count drift");
   push(errors, manifest?.counts?.selected === 0 && manifest?.counts?.contacted === 0, "manifest cannot claim selection or contact");
   push(errors, manifest?.authorization?.screening_outreach_authorized === false, "manifest cannot authorize outreach");
   push(errors, manifest?.authorization?.selection_authorized === false, "manifest cannot authorize selection");
@@ -177,10 +185,13 @@ export function validateGovernanceDiscoveryState({ contract, manifest, documents
     status: errors.length === 0 ? "pass" : "fail",
     contract_id: contract?.contract_id ?? null,
     candidate_discovery_count: discovery.total_discovered ?? null,
+    referral_source_count: discovery.referral_sources ?? null,
     selected_candidates: discovery.selected ?? null,
     contacted_candidates: discovery.contacted ?? null,
     T1_compensation_ceiling_usd: pay.total_ceiling ?? null,
     BlueDot_request_amount_usd: pay.BlueDot_request_amount_usd ?? null,
+    private_artifact_sha256: discovery.private_artifact_sha256 ?? null,
+    private_artifact_bytes: discovery.private_artifact_bytes ?? null,
     storage_effective: storage.storage_effective ?? null,
     contact_gate: contract?.next_gate?.status ?? null,
     errors,
