@@ -1,0 +1,212 @@
+{
+  "$schema": "https://www.metaphilosophy.org/schemas/bluedot-t1-precontact-preparation-v1.schema.json",
+  "contract_id": "mp-bluedot-t1-precontact-preparation-v1",
+  "contract_version": 1,
+  "status": "owner_approved_precontact_preparation_only_not_effective_for_contact_or_collection",
+  "approved_at": "2026-08-23",
+  "approved_by": "Ellen Sun",
+  "approval_record": {
+    "owner_instruction": "Approve T1 pre-contact preparation only.",
+    "instruction_date": "2026-08-23",
+    "interpretation": "Prepare exact draft materials, private blank templates, and a hash-bound synthetic packet. Do not contact, identify, select, invite, onboard, compensate, or give access to any person, and do not start collection or research."
+  },
+  "dependencies": {
+    "parent_protocol_contract_id": "mp-bluedot-timing-price-validation-v1",
+    "parent_protocol_contract_version": 1,
+    "parent_protocol_path": "ops/next-steps-2026-07-23/bluedot-timing-price-validation-v1.json",
+    "parent_protocol_blob_sha": "a9224d9275077e4036636cc4b34ad0a751734b81",
+    "parent_protocol_repository_head": "deb610d86c7ead0e530e81c0ed8492cf49772e3c",
+    "parent_protocol_owner_decision": "B",
+    "pilot_endpoint_implementation_head": "6a579c957b22719d52dc7c681a4107f517bb70eb"
+  },
+  "objective": "Remove document, privacy-design, task-packet, and record-schema preparation blockers while keeping every external T1 gate closed.",
+  "authorized_preparation_scope": {
+    "authorizes_precontact_document_drafting": true,
+    "authorizes_blank_private_template_preparation": true,
+    "authorizes_private_synthetic_packet_preparation": true,
+    "authorizes_hash_binding_and_local_nonmutating_verification": true,
+    "authorizes_public_precontact_readback": true
+  },
+  "prepared_artifacts": [
+    {
+      "path": "docs/bluedot-t1-participant-information-v1.md",
+      "status": "draft_prepared_not_approved_for_distribution"
+    },
+    {
+      "path": "docs/bluedot-t1-consent-and-record-v1.md",
+      "status": "draft_prepared_not_approved_for_signature_or_use"
+    },
+    {
+      "path": "docs/bluedot-t1-nonbinding-price-question-v1.md",
+      "status": "draft_prepared_not_authorized_for_use"
+    },
+    {
+      "path": "docs/bluedot-t1-qualification-and-selection-v1.md",
+      "status": "criteria_prepared_no_candidates_identified_or_selected"
+    },
+    {
+      "path": "docs/bluedot-t1-private-storage-retention-v1.md",
+      "status": "decision_packet_prepared_effective_storage_not_selected"
+    },
+    {
+      "path": "docs/bluedot-t1-precontact-operator-checklist-v1.md",
+      "status": "checklist_prepared_no_execution_authorized"
+    },
+    {
+      "path": "internal/bluedot-t1-consent-record-template-v1.json",
+      "status": "blank_template_no_consent_requested_or_recorded"
+    },
+    {
+      "path": "internal/bluedot-t1-candidate-selection-template-v1.json",
+      "status": "blank_template_no_candidate_data"
+    },
+    {
+      "path": "internal/bluedot-t1-private-evidence-v1.schema.json",
+      "status": "blank_schema_no_evidence"
+    },
+    {
+      "path": "internal/bluedot-t1-private-evidence-template-v1.json",
+      "status": "blank_template_no_people_work_or_price_records"
+    },
+    {
+      "path": "internal/bluedot-t1-synthetic-task-packet-manifest-v1.json",
+      "status": "hash_bound_private_packet_not_committed_or_distributed"
+    },
+    {
+      "path": "scripts/verify-bluedot-t1-precontact-preparation.mjs",
+      "status": "static_fail_closed_verifier"
+    },
+    {
+      "path": "test/bluedot-t1-precontact-preparation.test.mjs",
+      "status": "focused_regression_suite"
+    },
+    {
+      "path": "docs/bluedot-t1-precontact-readback-v1.md",
+      "status": "public_claim_state_readback"
+    }
+  ],
+  "measurement_geometry": {
+    "positions": 2,
+    "critiques_per_position": 4,
+    "paired_critique_units": 8,
+    "rater_people": 2,
+    "cause_coder_people": 2,
+    "minimum_distinct_people": 4,
+    "same_person_cross_role_prohibited": true,
+    "position_conclusion_records": 4,
+    "critique_interpretation_records": 16,
+    "initial_rating_records": 16,
+    "blind_self_check_records": 4,
+    "initial_cause_code_records": 16,
+    "reconciliation_rehearsal_cases": 2,
+    "reconciliation_person_records": 4,
+    "expected_total_timing_records": 72
+  },
+  "private_packet": {
+    "packet_id": "mp-bluedot-t1-synthetic-task-packet-v1",
+    "packet_version": 1,
+    "expected_filename": "bluedot-t1-synthetic-task-packet-v1.json",
+    "byte_sha256": "6b751132fd6752e3ed844091414b3d6e6a19389301286d1eb83f7a487969a850",
+    "contains_only_synthetic_material": true,
+    "stored_outside_repository": true,
+    "committed_to_repository": false,
+    "distributed": false,
+    "approved_for_T1_access": false,
+    "hash_verification_in_repository_ci_required": false,
+    "hash_verification_before_any_later_access_required": true
+  },
+  "current_state": {
+    "participant_information_prepared": true,
+    "participant_information_approved_for_distribution": false,
+    "consent_template_prepared": true,
+    "consent_requested": false,
+    "consent_recorded": false,
+    "qualification_criteria_prepared": true,
+    "candidates_identified": false,
+    "candidates_selected": false,
+    "alternates_identified": false,
+    "private_storage_properties_prepared": true,
+    "private_storage_location_selected": false,
+    "private_access_list_selected": false,
+    "retention_period_approved": false,
+    "deletion_process_approved": false,
+    "synthetic_task_packet_prepared_privately": true,
+    "synthetic_task_packet_distributed": false,
+    "blank_evidence_schema_prepared": true,
+    "human_evidence_records": 0,
+    "price_evidence_records": 0,
+    "research_ratings_created": 0,
+    "post_task_price_question_prepared": true,
+    "post_task_price_question_approved_for_use": false
+  },
+  "financial_boundary": {
+    "bluedot_request_amount_usd": null,
+    "individual_role_allocations_usd": null,
+    "T1_exercise_compensation_model": null,
+    "T1_exercise_compensation_amounts_usd": null,
+    "payment_or_reimbursement_promise_created": false,
+    "existing_pilot_honoraria_plan_amended": false,
+    "later_owner_financial_decision_required_before_contact": true
+  },
+  "research_and_ethics_boundary": {
+    "T1_is_not_the_48_critique_research_study": true,
+    "T1_human_activity_classification_determined": false,
+    "applicable_ethics_legal_or_institutional_review_complete": false,
+    "no_exemption_claimed": true,
+    "future_collection_must_resolve_applicable_review_requirements": true,
+    "synthetic_rehearsal_outputs_excluded_from_research_dataset": true,
+    "synthetic_rehearsal_outputs_excluded_from_model_evaluation": true
+  },
+  "claim_boundaries": [
+    "Pre-contact preparation is complete only at the document-and-template level.",
+    "No participant has been identified, selected, contacted, invited, consented, calibrated, or given access.",
+    "The private synthetic packet is prepared and hash-bound but is not approved for distribution.",
+    "No human timing or price evidence exists.",
+    "No research rating, usability validation, scientific validation, or model-improvement evidence is created by this package.",
+    "No payment, reimbursement, honorarium, grant amount, or individual allocation is promised or selected.",
+    "A later owner decision must bind the exact packet, people, storage controls, participant information, consent, and financial terms before any contact or access."
+  ],
+  "next_owner_gate": {
+    "gate_id": "BLUEDOT_T1_CONTACT_AND_ACCESS_GATE_V1",
+    "status": "closed",
+    "must_approve_together_before_any_contact_or_access": [
+      "exact participant-information version and distribution wording",
+      "exact consent version and consent-recording method",
+      "exact post-task nonbinding price-question version and validation/routing rules",
+      "exact private storage location, access principals, retention period, deletion process, and incident procedure",
+      "exact compensation or no-compensation terms for the T1 exercise",
+      "applicable research-ethics, legal, and institutional classification",
+      "exact private packet byte hash and exposure controls",
+      "exact four qualified controlled candidate IDs and any alternates",
+      "conflict and prior-exposure review procedure",
+      "calibration procedure and manual acceptance authority",
+      "contact channel, invitation wording, and access mechanism"
+    ],
+    "partial_approval_authorizes_contact": false,
+    "preparation_completion_authorizes_contact": false
+  },
+  "authorization_boundary": {
+    "authorizes_candidate_discovery_or_identity_collection": false,
+    "authorizes_external_outreach": false,
+    "authorizes_participant_identification": false,
+    "authorizes_participant_selection": false,
+    "authorizes_alternate_selection": false,
+    "authorizes_invitation_creation_or_sending": false,
+    "authorizes_participant_access": false,
+    "authorizes_packet_distribution": false,
+    "authorizes_consent_request_or_signature": false,
+    "authorizes_calibration_with_people": false,
+    "authorizes_human_timing_collection": false,
+    "authorizes_price_acceptance_collection": false,
+    "authorizes_research_ratings": false,
+    "authorizes_research_start": false,
+    "authorizes_payment_or_payment_promise": false,
+    "authorizes_grant_amount_selection": false,
+    "authorizes_grant_submission": false,
+    "authorizes_publication_of_private_evidence": false,
+    "authorizes_commit_or_push": false,
+    "authorizes_merge": false,
+    "authorizes_deployment": false,
+    "authorizes_production_or_staging_mutation": false
+  }
+}

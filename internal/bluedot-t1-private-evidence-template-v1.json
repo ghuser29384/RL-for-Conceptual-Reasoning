@@ -1,0 +1,50 @@
+{
+  "target_schema_id": "https://www.metaphilosophy.org/schemas/bluedot-t1-private-evidence-v1.schema.json",
+  "template_id": "mp-bluedot-t1-private-evidence-template-v1",
+  "template_version": 1,
+  "status": "blank_precontact_template_no_human_evidence",
+  "protocol_contract_id": "mp-bluedot-timing-price-validation-v1",
+  "precontact_contract_id": "mp-bluedot-t1-precontact-preparation-v1",
+  "private_packet_sha256": null,
+  "evidence_id": null,
+  "started_at": null,
+  "completed_at": null,
+  "authorization": {
+    "contact_and_access_gate_approved": false,
+    "participant_information_approved": false,
+    "consent_materials_approved": false,
+    "private_storage_approved": false,
+    "compensation_terms_approved": false,
+    "ethics_legal_classification_resolved": false,
+    "packet_hash_verified": false,
+    "four_people_selected": false,
+    "approval_record_ids": [],
+    "approved_at": null
+  },
+  "people": [],
+  "self_check_selection": {
+    "frozen_at": null,
+    "selected_slots": [
+      "P1/C2",
+      "P2/C3"
+    ],
+    "selection_independent_of_observed_outputs": true
+  },
+  "work_units": [],
+  "price_records": [],
+  "defects": [],
+  "claim_boundary": {
+    "research_ratings_created": false,
+    "research_start_authorized": false,
+    "payment_authorized": false,
+    "grant_submission_authorized": false,
+    "grant_amount_selected": false,
+    "public_participant_level_data_authorized": false
+  },
+  "repository_boundary": {
+    "template_only": true,
+    "filled_instance_must_not_be_committed": true,
+    "human_evidence_records": 0,
+    "price_evidence_records": 0
+  }
+}
