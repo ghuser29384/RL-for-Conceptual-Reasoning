@@ -1,0 +1,29 @@
+{
+  "manifest_id": "mp-bluedot-t1-candidate-discovery-manifest-v1",
+  "manifest_version": 2,
+  "private_artifact_id": "mp-bluedot-t1-candidate-discovery-private-v1",
+  "private_artifact_version": 2,
+  "private_artifact_filename": "bluedot_t1_candidate_discovery_private_2026-08-24.json",
+  "private_artifact_sha256": "0bba40a0470c2227fa2c9a2eece89db657470ba1524bb2ff8c835f92e50ef30d",
+  "private_artifact_bytes": 11688,
+  "stored_outside_repository": true,
+  "contains_candidate_names_or_emails": false,
+  "public_sources_verified_at": "2026-08-24",
+  "counts": {
+    "total_discovered": 8,
+    "rater_pool": 4,
+    "cause_coder_pool": 4,
+    "primary_for_later_screening": 4,
+    "alternates_for_later_screening": 4,
+    "referral_sources": 2,
+    "selected": 0,
+    "contacted": 0
+  },
+  "authorization": {
+    "public_candidate_discovery_completed": true,
+    "screening_outreach_authorized": false,
+    "selection_authorized": false,
+    "packet_access_authorized": false
+  },
+  "claim_boundary": "The manifest proves only that a private public-source shortlist and two possible referral sources were prepared and hash-bound. It does not prove willingness, qualification, conflict clearance, packet nonexposure, selection, or contact."
+}

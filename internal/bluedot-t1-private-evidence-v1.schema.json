@@ -1,0 +1,500 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://www.metaphilosophy.org/schemas/bluedot-t1-private-evidence-v1.schema.json",
+  "title": "BlueDot T1 private qualified timing and nonbinding price evidence",
+  "description": "Schema only. A conforming filled record remains private, pseudonymous, outside the repository, and cannot itself authorize contact, research, payment, grant submission, or deployment.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "evidence_id",
+    "schema_version",
+    "mode",
+    "data_class",
+    "protocol_contract_id",
+    "precontact_contract_id",
+    "private_packet_sha256",
+    "started_at",
+    "completed_at",
+    "authorization",
+    "people",
+    "self_check_selection",
+    "work_units",
+    "price_records",
+    "defects",
+    "claim_boundary"
+  ],
+  "properties": {
+    "evidence_id": {
+      "type": "string",
+      "pattern": "^[A-Z0-9_:-]{8,128}$"
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "mode": {
+      "const": "controlled_qualified_evidence"
+    },
+    "data_class": {
+      "const": "private_qualified_timing_price_evidence"
+    },
+    "protocol_contract_id": {
+      "const": "mp-bluedot-timing-price-validation-v1"
+    },
+    "precontact_contract_id": {
+      "const": "mp-bluedot-t1-precontact-preparation-v1"
+    },
+    "private_packet_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "started_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "completed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "authorization": {
+      "$ref": "#/$defs/authorization"
+    },
+    "people": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "$ref": "#/$defs/person"
+      }
+    },
+    "self_check_selection": {
+      "$ref": "#/$defs/selfCheck"
+    },
+    "work_units": {
+      "type": "array",
+      "minItems": 72,
+      "maxItems": 72,
+      "items": {
+        "$ref": "#/$defs/workUnit"
+      }
+    },
+    "price_records": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "$ref": "#/$defs/priceRecord"
+      }
+    },
+    "defects": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/defect"
+      }
+    },
+    "claim_boundary": {
+      "$ref": "#/$defs/claimBoundary"
+    }
+  },
+  "$defs": {
+    "controlledId": {
+      "type": "string",
+      "pattern": "^[A-Z0-9_:-]{6,128}$"
+    },
+    "authorization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "contact_and_access_gate_approved",
+        "participant_information_approved",
+        "consent_materials_approved",
+        "private_storage_approved",
+        "compensation_terms_approved",
+        "ethics_legal_classification_resolved",
+        "packet_hash_verified",
+        "four_people_selected",
+        "approval_record_ids",
+        "approved_at"
+      ],
+      "properties": {
+        "contact_and_access_gate_approved": {
+          "const": true
+        },
+        "participant_information_approved": {
+          "const": true
+        },
+        "consent_materials_approved": {
+          "const": true
+        },
+        "private_storage_approved": {
+          "const": true
+        },
+        "compensation_terms_approved": {
+          "const": true
+        },
+        "ethics_legal_classification_resolved": {
+          "const": true
+        },
+        "packet_hash_verified": {
+          "const": true
+        },
+        "four_people_selected": {
+          "const": true
+        },
+        "approval_record_ids": {
+          "type": "array",
+          "minItems": 4,
+          "items": {
+            "$ref": "#/$defs/controlledId"
+          }
+        },
+        "approved_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "person": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evidence_person_id",
+        "role",
+        "adult_confirmed",
+        "qualification_documented_privately",
+        "participant_information_received",
+        "consent_recorded",
+        "conflict_review_complete",
+        "prior_exposure_review_complete",
+        "calibration_complete",
+        "manual_acceptance_decision",
+        "scope_and_price_question_understood",
+        "post_task_price_record_complete"
+      ],
+      "properties": {
+        "evidence_person_id": {
+          "$ref": "#/$defs/controlledId"
+        },
+        "role": {
+          "enum": [
+            "rater",
+            "cause_coder"
+          ]
+        },
+        "adult_confirmed": {
+          "const": true
+        },
+        "qualification_documented_privately": {
+          "const": true
+        },
+        "participant_information_received": {
+          "const": true
+        },
+        "consent_recorded": {
+          "const": true
+        },
+        "conflict_review_complete": {
+          "const": true
+        },
+        "prior_exposure_review_complete": {
+          "const": true
+        },
+        "calibration_complete": {
+          "const": true
+        },
+        "manual_acceptance_decision": {
+          "const": "accepted_for_T1_role"
+        },
+        "scope_and_price_question_understood": {
+          "const": true
+        },
+        "post_task_price_record_complete": {
+          "const": true
+        }
+      }
+    },
+    "selfCheck": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "frozen_at",
+        "selected_slots",
+        "selection_independent_of_observed_outputs"
+      ],
+      "properties": {
+        "frozen_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "selected_slots": {
+          "const": [
+            "P1/C2",
+            "P2/C3"
+          ]
+        },
+        "selection_independent_of_observed_outputs": {
+          "const": true
+        }
+      }
+    },
+    "workUnit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "work_unit_id",
+        "evidence_person_id",
+        "role",
+        "stage",
+        "slot",
+        "timing_method",
+        "started_at",
+        "completed_at",
+        "active_seconds",
+        "paused_seconds",
+        "interruption_count",
+        "imputed",
+        "complete",
+        "excluded",
+        "exclusion_reason"
+      ],
+      "properties": {
+        "work_unit_id": {
+          "$ref": "#/$defs/controlledId"
+        },
+        "evidence_person_id": {
+          "$ref": "#/$defs/controlledId"
+        },
+        "role": {
+          "enum": [
+            "rater",
+            "cause_coder"
+          ]
+        },
+        "stage": {
+          "enum": [
+            "orientation",
+            "calibration",
+            "position_conclusion",
+            "critique_interpretation",
+            "initial_scoring",
+            "blind_self_check",
+            "initial_cause_code",
+            "reconciliation_rehearsal",
+            "administration"
+          ]
+        },
+        "slot": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 64
+        },
+        "timing_method": {
+          "const": "monotonic_active_timer_v1"
+        },
+        "started_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "completed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "active_seconds": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "paused_seconds": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "interruption_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "imputed": {
+          "const": false
+        },
+        "complete": {
+          "type": "boolean"
+        },
+        "excluded": {
+          "type": "boolean"
+        },
+        "exclusion_reason": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 256
+        }
+      }
+    },
+    "priceRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "price_record_id",
+        "evidence_person_id",
+        "role",
+        "currency",
+        "scope_reviewed",
+        "post_task",
+        "nonbinding",
+        "response_status",
+        "minimum_acceptable_fixed_honorarium_usd",
+        "preferred_fixed_honorarium_usd",
+        "maximum_acceptable_workload_hours",
+        "recorded_at"
+      ],
+      "properties": {
+        "price_record_id": {
+          "$ref": "#/$defs/controlledId"
+        },
+        "evidence_person_id": {
+          "$ref": "#/$defs/controlledId"
+        },
+        "role": {
+          "enum": [
+            "rater",
+            "cause_coder"
+          ]
+        },
+        "currency": {
+          "const": "USD"
+        },
+        "scope_reviewed": {
+          "const": true
+        },
+        "post_task": {
+          "const": true
+        },
+        "nonbinding": {
+          "const": true
+        },
+        "response_status": {
+          "enum": [
+            "usable_amount_evidence",
+            "declines_fixed_honorarium_model",
+            "needs_scope_revision"
+          ]
+        },
+        "minimum_acceptable_fixed_honorarium_usd": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "preferred_fixed_honorarium_usd": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "maximum_acceptable_workload_hours": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "defect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "defect_id",
+        "severity",
+        "category",
+        "status",
+        "opened_at"
+      ],
+      "properties": {
+        "defect_id": {
+          "$ref": "#/$defs/controlledId"
+        },
+        "severity": {
+          "enum": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ]
+        },
+        "category": {
+          "enum": [
+            "privacy",
+            "consent",
+            "instrumentation",
+            "instructions",
+            "task_packet",
+            "access",
+            "other"
+          ]
+        },
+        "status": {
+          "enum": [
+            "open",
+            "resolved",
+            "accepted_nonblocking"
+          ]
+        },
+        "opened_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "resolved_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        }
+      }
+    },
+    "claimBoundary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "research_ratings_created",
+        "research_start_authorized",
+        "payment_authorized",
+        "grant_submission_authorized",
+        "grant_amount_selected",
+        "public_participant_level_data_authorized"
+      ],
+      "properties": {
+        "research_ratings_created": {
+          "const": false
+        },
+        "research_start_authorized": {
+          "const": false
+        },
+        "payment_authorized": {
+          "const": false
+        },
+        "grant_submission_authorized": {
+          "const": false
+        },
+        "grant_amount_selected": {
+          "const": false
+        },
+        "public_participant_level_data_authorized": {
+          "const": false
+        }
+      }
+    }
+  },
+  "x-metaphilosophy-privacy-boundary": {
+    "filled_instances_must_not_be_committed": true,
+    "legal_names_contact_details_jurisdictions_payment_details_and_identity_link_keys_prohibited": true,
+    "public_output_requires_separate_sanitizer": true
+  }
+}

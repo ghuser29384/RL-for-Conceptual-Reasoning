@@ -1,0 +1,91 @@
+{
+  "$schema": "https://www.metaphilosophy.org/schemas/bluedot-t1-synthetic-task-packet-manifest-v1.schema.json",
+  "manifest_id": "mp-bluedot-t1-synthetic-task-packet-manifest-v1",
+  "manifest_version": 1,
+  "status": "private_packet_hash_bound_not_committed_not_distributed",
+  "parent_precontact_contract_id": "mp-bluedot-t1-precontact-preparation-v1",
+  "packet": {
+    "packet_id": "mp-bluedot-t1-synthetic-task-packet-v1",
+    "packet_version": 1,
+    "expected_filename": "bluedot-t1-synthetic-task-packet-v1.json",
+    "byte_sha256": "6b751132fd6752e3ed844091414b3d6e6a19389301286d1eb83f7a487969a850",
+    "data_class": "private_synthetic_workload_measurement_packet",
+    "contains_only_original_synthetic_material": true,
+    "stored_outside_repository": true,
+    "committed_to_repository": false,
+    "distributed": false,
+    "approved_for_T1_access": false
+  },
+  "geometry": {
+    "positions": 2,
+    "critiques_per_position": 4,
+    "paired_critique_units": 8,
+    "rater_people": 2,
+    "cause_coder_people": 2,
+    "minimum_distinct_people": 4,
+    "position_conclusion_records": 4,
+    "critique_interpretation_records": 16,
+    "initial_rating_records": 16,
+    "blind_self_check_records": 4,
+    "initial_cause_code_records": 16,
+    "reconciliation_rehearsal_cases": 2,
+    "reconciliation_person_records": 4,
+    "expected_total_timing_records": 72
+  },
+  "slot_inventory": {
+    "position_slots": [
+      "P1",
+      "P2"
+    ],
+    "critique_slots": [
+      "P1/C1",
+      "P1/C2",
+      "P1/C3",
+      "P1/C4",
+      "P2/C1",
+      "P2/C2",
+      "P2/C3",
+      "P2/C4"
+    ],
+    "self_check_slots": [
+      "P1/C2",
+      "P2/C3"
+    ],
+    "reconciliation_slots": [
+      "REC_01",
+      "REC_02"
+    ]
+  },
+  "content_boundary": {
+    "position_or_critique_text_in_manifest": false,
+    "calibration_text_in_manifest": false,
+    "reconciliation_text_in_manifest": false,
+    "human_scores_or_expected_answers_in_manifest": false,
+    "private_packet_required_for_future_access": true,
+    "hash_must_be_reverified_before_future_access": true,
+    "packet_replacement_requires_new_manifest_and_owner_decision": true,
+    "master_operator_packet_direct_distribution_prohibited": true,
+    "participant_specific_private_projection_required": true,
+    "generated_bundle_hash_required": true
+  },
+  "submission_boundary": {
+    "future_outputs_are_workload_rehearsal_only": true,
+    "future_outputs_excluded_from_research_dataset": true,
+    "future_outputs_excluded_from_model_evaluation": true,
+    "future_outputs_do_not_validate_raters_models_or_benchmark": true
+  },
+  "authorization": {
+    "distribution_authorized": false,
+    "participant_access_authorized": false,
+    "human_timing_authorized": false,
+    "price_collection_authorized": false,
+    "research_rating_authorized": false,
+    "payment_authorized": false
+  },
+  "scope_limitations": {
+    "representative_sample_of_full_pilot_topics_or_difficulty": false,
+    "automatic_linear_extrapolation_authorized": false,
+    "price_evidence_scope_specific": true,
+    "packet_hash_required_in_any_later_timing_or_price_claim": true
+  }
+}

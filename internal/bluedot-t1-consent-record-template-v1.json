@@ -1,0 +1,56 @@
+{
+  "$schema": "https://www.metaphilosophy.org/schemas/bluedot-t1-consent-record-v1.schema.json",
+  "template_id": "mp-bluedot-t1-consent-record-template-v1",
+  "template_version": 1,
+  "status": "blank_precontact_template_not_for_use",
+  "parent_precontact_contract_id": "mp-bluedot-t1-precontact-preparation-v1",
+  "document_bindings": {
+    "participant_information_path": "docs/bluedot-t1-participant-information-v1.md",
+    "participant_information_sha256": null,
+    "consent_process_path": "docs/bluedot-t1-consent-and-record-v1.md",
+    "consent_process_sha256": null,
+    "storage_policy_path": "docs/bluedot-t1-private-storage-retention-v1.md",
+    "storage_policy_sha256": null,
+    "private_packet_sha256": null
+  },
+  "controlled_record": {
+    "consent_record_id": null,
+    "evidence_person_id": null,
+    "role": null,
+    "consent_status": "not_requested",
+    "participant_information_received": false,
+    "questions_answered": false,
+    "all_required_affirmations": false,
+    "aggregate_use_consent": false,
+    "signed_or_affirmed_at": null,
+    "recording_method": null,
+    "recorded_by_controlled_id": null,
+    "withdrawn_at": null,
+    "withdrawal_scope": null,
+    "withdrawal_processed_at": null
+  },
+  "required_affirmation_keys": [
+    "adult_18_or_over",
+    "read_exact_information_sheet",
+    "questions_answered",
+    "synthetic_scope_understood",
+    "not_48_critique_study_understood",
+    "workload_recording_understood",
+    "session_cap_and_stop_right_understood",
+    "post_task_nonbinding_price_question_understood",
+    "no_payment_or_employment_promise_understood",
+    "compensation_or_no_compensation_terms_understood",
+    "privacy_storage_retention_deletion_understood",
+    "individual_amounts_not_public_understood",
+    "withdrawal_limits_understood",
+    "voluntary_participation",
+    "deidentified_aggregate_use"
+  ],
+  "affirmations": {},
+  "repository_boundary": {
+    "filled_copy_must_not_be_committed": true,
+    "legal_name_or_contact_fields_permitted_in_this_template": false,
+    "consent_requested_by_this_template": false,
+    "consent_recorded_by_this_template": false
+  }
+}
